@@ -1,0 +1,1595 @@
+[
+  {
+    "bin": "1A",
+    "name": "#6 × 3/4\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #6 × 3/4\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Thin hardware into wood",
+      "• Small hinges and fittings",
+      "• Small craft assemblies"
+    ],
+    "avoid": [
+      "• Heavy loads or thick joints",
+      "• Drywall alone",
+      "• Metal or masonry"
+    ],
+    "image": "images/1A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_01.pdf"
+  },
+  {
+    "bin": "1B",
+    "name": "#6 × 1\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #6 × 1\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Small cabinet fittings",
+      "• Light-duty wood repairs",
+      "• Thin brackets into wood"
+    ],
+    "avoid": [
+      "• Structural joints",
+      "• Metal or masonry",
+      "• Stock too thin for screw"
+    ],
+    "image": "images/1B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_01.pdf"
+  },
+  {
+    "bin": "2A",
+    "name": "#6 × 1-1/4\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #6 × 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Light trim assemblies",
+      "• Small wooden boxes",
+      "• Joining thin wood parts"
+    ],
+    "avoid": [
+      "• Heavy furniture joints",
+      "• Metal or masonry",
+      "• Stock too thin for screw"
+    ],
+    "image": "images/2A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_01.pdf"
+  },
+  {
+    "bin": "2B",
+    "name": "#6 × 1-5/8\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #6 × 1-5/8\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Light woodworking",
+      "• Trim into wood backing",
+      "• Thin boards to thicker wood"
+    ],
+    "avoid": [
+      "• Structural framing",
+      "• Drywall alone",
+      "• Shallow backing"
+    ],
+    "image": "images/2B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_01.pdf"
+  },
+  {
+    "bin": "3A",
+    "name": "#8 × 1\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #8 × 1\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• General wood repairs",
+      "• Cabinet hardware",
+      "• Small brackets into wood"
+    ],
+    "avoid": [
+      "• Heavy structural loads",
+      "• Metal or masonry",
+      "• Stock too thin for screw"
+    ],
+    "image": "images/3A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_01.pdf"
+  },
+  {
+    "bin": "3B",
+    "name": "#8 × 1-1/4\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #8 × 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Cabinet fittings into wood",
+      "• Small boxes and wood repairs",
+      "• Joining thin wood parts"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/3B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_02.pdf"
+  },
+  {
+    "bin": "4A",
+    "name": "#8 × 1-5/8\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #8 × 1-5/8\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Light furniture assembly",
+      "• Trim into wood backing",
+      "• Joining thin boards to thicker wood"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/4A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_02.pdf"
+  },
+  {
+    "bin": "4B",
+    "name": "#8 × 2\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #8 × 2\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Wood cleats and brackets",
+      "• Joining boards with thick backing",
+      "• General furniture repairs"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/4B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_02.pdf"
+  },
+  {
+    "bin": "5A",
+    "name": "#8 × 2-1/2\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #8 × 2-1/2\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Joining thicker wood parts",
+      "• Workshop jigs and fixtures",
+      "• Wood cleats into solid backing"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/5A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_02.pdf"
+  },
+  {
+    "bin": "5B",
+    "name": "#8 × 3\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #8 × 3\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Deep wood-to-wood joints",
+      "• Thick blocking and cleats",
+      "• Nonstructural workshop",
+      "assemblies"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/5B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_02.pdf"
+  },
+  {
+    "bin": "6A",
+    "name": "#10 × 1-1/4\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #10 × 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Furniture hardware into wood",
+      "• Small wood brackets",
+      "• Short wood-to-wood joints"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/6A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_03.pdf"
+  },
+  {
+    "bin": "6B",
+    "name": "#10 × 1-5/8\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #10 × 1-5/8\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Furniture assembly",
+      "• Wood cleats with solid backing",
+      "• Joining boards of suitable thickness"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/6B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_03.pdf"
+  },
+  {
+    "bin": "7A",
+    "name": "#10 × 2\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #10 × 2\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Workshop fixtures",
+      "• Wood-to-wood connections",
+      "• General furniture repairs"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/7A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_03.pdf"
+  },
+  {
+    "bin": "7B",
+    "name": "#10 × 2-1/2\" Phillips flat-head wood screws",
+    "spec": [
+      "Size: #10 × 2-1/2\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Phillips"
+    ],
+    "best": [
+      "• Thicker wood assemblies",
+      "• Cleats into solid wood",
+      "• Nonstructural workshop projects"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Metal, masonry or drywall alone",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/7B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_03.pdf"
+  },
+  {
+    "bin": "8A",
+    "name": "#8 × 1-1/4\" trim-head screws",
+    "spec": [
+      "Size: #8 × 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Small trim head · Drive varies"
+    ],
+    "best": [
+      "• Thin decorative wood trim",
+      "• Small molding repairs",
+      "• Concealed finish fastening"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Hardware needing a wide head",
+      "• Metal or masonry fastening"
+    ],
+    "image": "images/8A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_03.pdf"
+  },
+  {
+    "bin": "8B",
+    "name": "#8 × 2\" trim-head screws",
+    "spec": [
+      "Size: #8 × 2\"",
+      "Material: Typically steel",
+      "Head: Small trim head · Drive varies"
+    ],
+    "best": [
+      "• Thicker decorative trim",
+      "• Finish fastening into solid wood",
+      "• Molding with suitable backing"
+    ],
+    "avoid": [
+      "• Structural or heavy loads",
+      "• Hardware needing a wide head",
+      "• Thin backing or masonry"
+    ],
+    "image": "images/8B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_04.pdf"
+  },
+  {
+    "bin": "9A",
+    "name": "#8 × 1-1/4\" cabinet installation screws",
+    "spec": [
+      "Size: #8 × 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Washer head · Drive varies"
+    ],
+    "best": [
+      "• Joining cabinet face frames*",
+      "• Cabinet hardware with clearance",
+      "• Short wood-to-wood fastening"
+    ],
+    "avoid": [
+      "• Hanging cabinets without approval",
+      "• Thin stock that may split",
+      "• Drywall alone"
+    ],
+    "image": "images/9A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_04.pdf"
+  },
+  {
+    "bin": "9B",
+    "name": "#8 × 2\" cabinet installation screws",
+    "spec": [
+      "Size: #8 × 2\"",
+      "Material: Typically steel",
+      "Head: Washer head · Drive varies"
+    ],
+    "best": [
+      "• Cabinet fastening to solid wood",
+      "• Joining thicker cabinet parts",
+      "• Wide-head clamping applications"
+    ],
+    "avoid": [
+      "• Drywall alone",
+      "• Wall hanging if not rated",
+      "• Backing too thin for screw"
+    ],
+    "image": "images/9B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_04.pdf"
+  },
+  {
+    "bin": "10A",
+    "name": "1-1/4\" coarse-thread pocket-hole screws for softwood",
+    "spec": [
+      "Size: 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Washer head · Square drive typical"
+    ],
+    "best": [
+      "• Pine and other softwoods",
+      "• Plywood pocket-hole joints",
+      "• Furniture frames and small builds"
+    ],
+    "avoid": [
+      "• Dense hardwoods",
+      "• Structural or heavy loads",
+      "• Stock too thin for screw"
+    ],
+    "image": "images/10A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_04.pdf"
+  },
+  {
+    "bin": "10B",
+    "name": "1-1/4\" fine-thread pocket-hole screws for hardwood",
+    "spec": [
+      "Size: 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Washer head · Square drive typical"
+    ],
+    "best": [
+      "• Oak, maple and other hardwoods",
+      "• Hardwood face-frame joints",
+      "• Furniture pocket-hole joinery"
+    ],
+    "avoid": [
+      "• Softwood where coarse is needed",
+      "• Structural or heavy loads",
+      "• Stock too thin for screw"
+    ],
+    "image": "images/10B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_04.pdf"
+  },
+  {
+    "bin": "11A",
+    "name": "#8 × 1-1/4\" multipurpose construction screws",
+    "spec": [
+      "Size: #8 × 1-1/4\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Drive varies"
+    ],
+    "best": [
+      "• Small wood assemblies",
+      "• Thin plywood to wood backing",
+      "• Light-duty repair projects"
+    ],
+    "avoid": [
+      "• Drywall installation",
+      "• Structural loads unless rated",
+      "• Exterior use unless rated"
+    ],
+    "image": "images/11A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_05.pdf"
+  },
+  {
+    "bin": "11B",
+    "name": "#8 × 2\" multipurpose construction screws",
+    "spec": [
+      "Size: #8 × 2\"",
+      "Material: Typically steel",
+      "Head: Countersunk · Drive varies"
+    ],
+    "best": [
+      "• Wood-to-wood assembly",
+      "• Workshop fixtures and cleats",
+      "• Thicker plywood to framing"
+    ],
+    "avoid": [
+      "• Drywall installation",
+      "• Structural loads unless rated",
+      "• Exterior use unless rated"
+    ],
+    "image": "images/11B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_05.pdf"
+  },
+  {
+    "bin": "12A",
+    "name": "#10 × 2-1/2\" exterior-rated construction screws",
+    "spec": [
+      "Size: #10 × 2-1/2\"",
+      "Material: Typically corrosion-resistant coated steel",
+      "Head: Countersunk · Drive varies"
+    ],
+    "best": [
+      "• Outdoor wood assemblies",
+      "• Exterior trim with suitable backing",
+      "• General outdoor repairs"
+    ],
+    "avoid": [
+      "• Structural loads unless rated",
+      "• Treated wood unless compatible",
+      "• Metal or masonry"
+    ],
+    "image": "images/12A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_05.pdf"
+  },
+  {
+    "bin": "12B",
+    "name": "#10 × 3\" exterior-rated construction screws",
+    "spec": [
+      "Size: #10 × 3\"",
+      "Material: Typically corrosion-resistant coated steel",
+      "Head: Countersunk · Drive varies"
+    ],
+    "best": [
+      "• Thicker outdoor wood joints",
+      "• Outdoor frames and repairs",
+      "• Fastening into solid wood backing"
+    ],
+    "avoid": [
+      "• Structural loads unless rated",
+      "• Treated wood unless compatible",
+      "• Thin stock or masonry"
+    ],
+    "image": "images/12B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_05.pdf"
+  },
+  {
+    "bin": "13A",
+    "name": "#6 × 1-1/4\" coarse-thread drywall screws",
+    "spec": [
+      "Size: #6 × 1-1/4\"",
+      "Material: Typically phosphate-coated steel",
+      "Head: Bugle head · Phillips typical"
+    ],
+    "best": [
+      "• 1/2\" drywall to wood studs",
+      "• Interior drywall repairs",
+      "• Drywall patch installation"
+    ],
+    "avoid": [
+      "• Furniture or structural joints",
+      "• Outdoor or damp locations",
+      "• Metal studs (use suitable screw)"
+    ],
+    "image": "images/13A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_05.pdf"
+  },
+  {
+    "bin": "13B",
+    "name": "#8 × 2\" coarse-thread drywall screws",
+    "spec": [
+      "Size: #8 × 2\"",
+      "Material: Typically phosphate-coated steel",
+      "Head: Bugle head · Phillips typical"
+    ],
+    "best": [
+      "• Drywall over thicker layers",
+      "• Drywall to wood framing",
+      "• Interior drywall repairs"
+    ],
+    "avoid": [
+      "• Furniture or structural joints",
+      "• Outdoor or damp locations",
+      "• Metal studs (use suitable screw)"
+    ],
+    "image": "images/13B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_06.pdf"
+  },
+  {
+    "bin": "14A",
+    "name": "#8 × 1/2\" stainless steel self-tapping sheet-metal screws",
+    "spec": [
+      "Size: #8 × 1/2\"",
+      "Material: Stainless steel",
+      "Head: Pan head · Phillips shown"
+    ],
+    "best": [
+      "• Thin sheet-metal brackets",
+      "• Small fixture repairs",
+      "• Short metal-to-metal fastening"
+    ],
+    "avoid": [
+      "• Thick steel without preparation",
+      "• Structural connections",
+      "• Wood joints or masonry"
+    ],
+    "image": "images/14A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_06.pdf"
+  },
+  {
+    "bin": "14B",
+    "name": "#10 × 3/4\" stainless steel self-tapping sheet-metal screws",
+    "spec": [
+      "Size: #10 × 3/4\"",
+      "Material: Stainless steel",
+      "Head: Pan head · Phillips shown"
+    ],
+    "best": [
+      "• Thin metal components",
+      "• Appliance or fixture repairs",
+      "• Suitable metal brackets"
+    ],
+    "avoid": [
+      "• Structural connections",
+      "• Oversized or stripped holes",
+      "• Masonry or thick steel"
+    ],
+    "image": "images/14B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_06.pdf"
+  },
+  {
+    "bin": "15A",
+    "name": "4d (1-1/2\") finishing nails",
+    "spec": [
+      "Size: 4d (1-1/2\")",
+      "Material: Typically steel",
+      "Head: Small finish head · Hammer driven"
+    ],
+    "best": [
+      "• Thin trim and molding",
+      "• Small decorative woodwork",
+      "• Light finish carpentry"
+    ],
+    "avoid": [
+      "• Structural framing",
+      "• Heavy hanging loads",
+      "• Exterior use unless rated"
+    ],
+    "image": "images/15A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_06.pdf"
+  },
+  {
+    "bin": "15B",
+    "name": "6d (2\") finishing nails",
+    "spec": [
+      "Size: 6d (2\")",
+      "Material: Typically steel",
+      "Head: Small finish head · Hammer driven"
+    ],
+    "best": [
+      "• Baseboards and door casing",
+      "• Thicker molding into backing",
+      "• Light finish carpentry"
+    ],
+    "avoid": [
+      "• Structural framing",
+      "• Heavy hanging loads",
+      "• Thin stock that may split"
+    ],
+    "image": "images/15B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_06.pdf"
+  },
+  {
+    "bin": "16A",
+    "name": "6d (2\") common nails",
+    "spec": [
+      "Size: 6d (2\")",
+      "Material: Typically steel",
+      "Head: Flat head · Hammer driven"
+    ],
+    "best": [
+      "• Small wood assemblies",
+      "• General rough carpentry",
+      "• Fastening into solid wood"
+    ],
+    "avoid": [
+      "• Fine visible trim",
+      "• Drywall-only mounting",
+      "• Exterior use unless rated"
+    ],
+    "image": "images/16A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_07.pdf"
+  },
+  {
+    "bin": "16B",
+    "name": "8d (2-1/2\") common nails",
+    "spec": [
+      "Size: 8d (2-1/2\")",
+      "Material: Typically steel",
+      "Head: Flat head · Hammer driven"
+    ],
+    "best": [
+      "• Thicker wood assemblies",
+      "• General rough carpentry",
+      "• Wood-to-wood fastening"
+    ],
+    "avoid": [
+      "• Thin stock prone to splitting",
+      "• Fine visible trim",
+      "• Structural joints unless specified"
+    ],
+    "image": "images/16B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_07.pdf"
+  },
+  {
+    "bin": "17A",
+    "name": "Picture hanging hooks",
+    "spec": [
+      "Size: Varies by rated capacity",
+      "Material: Typically brass-plated steel",
+      "Head: Angled nail · Open hook"
+    ],
+    "best": [
+      "• Light framed pictures",
+      "• Wall decor with hanging wire",
+      "• Compatible wall surfaces"
+    ],
+    "avoid": [
+      "• Loads above package rating",
+      "• Shelves or cabinets",
+      "• Ceiling suspension"
+    ],
+    "image": "images/17A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_07.pdf"
+  },
+  {
+    "bin": "17B",
+    "name": "Heavy-duty picture hangers",
+    "spec": [
+      "Size: Varies by rated capacity",
+      "Material: Typically brass-plated steel",
+      "Head: Multiple nails · Open hook"
+    ],
+    "best": [
+      "• Larger framed pictures",
+      "• Rated picture hanging",
+      "• Compatible wall surfaces"
+    ],
+    "avoid": [
+      "• Loads above package rating",
+      "• TVs or cabinets",
+      "• Damaged or unsuitable walls"
+    ],
+    "image": "images/17B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_07.pdf"
+  },
+  {
+    "bin": "18A",
+    "name": "Small screw eyes",
+    "spec": [
+      "Size: Small assorted sizes",
+      "Material: Typically zinc-plated steel",
+      "Head: Closed eye · Twist in"
+    ],
+    "best": [
+      "• Picture wire attachment",
+      "• Light cord guides in wood",
+      "• Small craft projects"
+    ],
+    "avoid": [
+      "• Lifting or overhead loads",
+      "• Heavy tension or safety loads",
+      "• Unsupported drywall"
+    ],
+    "image": "images/18A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_07.pdf"
+  },
+  {
+    "bin": "18B",
+    "name": "Small cup hooks",
+    "spec": [
+      "Size: Small assorted sizes",
+      "Material: Typically brass-plated steel",
+      "Head: Open hook · Twist in"
+    ],
+    "best": [
+      "• Light cups and utensils",
+      "• Small craft projects",
+      "• Solid wood mounting"
+    ],
+    "avoid": [
+      "• Heavy or overhead loads",
+      "• Unsupported drywall",
+      "• Safety-critical suspension"
+    ],
+    "image": "images/18B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_08.pdf"
+  },
+  {
+    "bin": "19A",
+    "name": "#6 plastic ribbed drywall anchors",
+    "spec": [
+      "Size: #6 matching screw",
+      "Material: Typically nylon or plastic",
+      "Head: Ribbed plug · Matching screw"
+    ],
+    "best": [
+      "• Light wall decor",
+      "• Small fixtures in sound drywall",
+      "• Rated hollow-wall applications"
+    ],
+    "avoid": [
+      "• Heavy cabinets or TVs",
+      "• Damaged drywall",
+      "• Loads above package rating"
+    ],
+    "image": "images/19A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_08.pdf"
+  },
+  {
+    "bin": "19B",
+    "name": "#8 plastic ribbed drywall anchors",
+    "spec": [
+      "Size: #8 matching screw",
+      "Material: Typically nylon or plastic",
+      "Head: Ribbed plug · Matching screw"
+    ],
+    "best": [
+      "• Light wall decor",
+      "• Small fixtures in sound drywall",
+      "• Rated hollow-wall applications"
+    ],
+    "avoid": [
+      "• Heavy cabinets or TVs",
+      "• Damaged drywall",
+      "• Loads above package rating"
+    ],
+    "image": "images/19B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_08.pdf"
+  },
+  {
+    "bin": "20A",
+    "name": "#10–#12 plastic ribbed drywall anchors",
+    "spec": [
+      "Size: #10–#12 matching screw",
+      "Material: Typically nylon or plastic",
+      "Head: Ribbed plug · Matching screw"
+    ],
+    "best": [
+      "• Light wall decor",
+      "• Small fixtures in sound drywall",
+      "• Rated hollow-wall applications"
+    ],
+    "avoid": [
+      "• Heavy cabinets or TVs",
+      "• Damaged drywall",
+      "• Loads above package rating"
+    ],
+    "image": "images/20A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_08.pdf"
+  },
+  {
+    "bin": "20B",
+    "name": "Plastic masonry expansion anchors",
+    "spec": [
+      "Size: Match plug, bit and screw",
+      "Material: Typically nylon or plastic",
+      "Head: Expansion plug"
+    ],
+    "best": [
+      "• Concrete or solid brick",
+      "• Light fixtures and brackets",
+      "• Compatible masonry substrates"
+    ],
+    "avoid": [
+      "• Unsupported drywall",
+      "• Oversized or crumbling holes",
+      "• Structural or overhead loads"
+    ],
+    "image": "images/20B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_08.pdf"
+  },
+  {
+    "bin": "21A",
+    "name": "Plastic self-drilling drywall anchors",
+    "spec": [
+      "Size: Match supplied screw",
+      "Material: Typically nylon",
+      "Head: Phillips installation recess"
+    ],
+    "best": [
+      "• Rated fixtures in sound drywall",
+      "• Light wall-mounted accessories",
+      "• Hollow drywall without studs"
+    ],
+    "avoid": [
+      "• Concrete or brick",
+      "• Heavy cabinets or TVs",
+      "• Overtightening or damaged drywall"
+    ],
+    "image": "images/21A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_09.pdf"
+  },
+  {
+    "bin": "21B",
+    "name": "Metal self-drilling drywall anchors",
+    "spec": [
+      "Size: Match supplied screw",
+      "Material: Typically zinc alloy",
+      "Head: Phillips installation recess"
+    ],
+    "best": [
+      "• Rated fixtures in sound drywall",
+      "• Light wall-mounted accessories",
+      "• Hollow drywall without studs"
+    ],
+    "avoid": [
+      "• Concrete or brick",
+      "• Heavy cabinets or TVs",
+      "• Overtightening or damaged drywall"
+    ],
+    "image": "images/21B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_09.pdf"
+  },
+  {
+    "bin": "22A",
+    "name": "Small toggle bolts",
+    "spec": [
+      "Size: Match bolt and wall thickness",
+      "Material: Typically zinc-plated steel",
+      "Head: Machine bolt · Spring wings"
+    ],
+    "best": [
+      "• Rated hollow-wall fixtures",
+      "• Brackets without stud access",
+      "• Spreading load behind drywall"
+    ],
+    "avoid": [
+      "• Solid masonry or studs",
+      "• Insufficient cavity clearance",
+      "• Loads above system rating"
+    ],
+    "image": "images/22A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_09.pdf"
+  },
+  {
+    "bin": "22B",
+    "name": "Heavy-duty spring-wing toggle bolts",
+    "spec": [
+      "Size: Match bolt and wall thickness",
+      "Material: Typically zinc-plated steel",
+      "Head: Machine bolt · Spring wings"
+    ],
+    "best": [
+      "• Rated hollow-wall fixtures",
+      "• Brackets without stud access",
+      "• Spreading load behind drywall"
+    ],
+    "avoid": [
+      "• Solid masonry or studs",
+      "• Insufficient cavity clearance",
+      "• Loads above system rating"
+    ],
+    "image": "images/22B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_09.pdf"
+  },
+  {
+    "bin": "23A",
+    "name": "#8-32 × 1/2\" stainless Phillips pan-head machine screws",
+    "spec": [
+      "Size: #8-32 × 1/2\"",
+      "Material: Stainless steel",
+      "Head: Phillips pan head"
+    ],
+    "best": [
+      "• Matching tapped holes or nuts",
+      "• Fixture and appliance repairs",
+      "• Metal hardware assembly"
+    ],
+    "avoid": [
+      "• Driving directly into wood",
+      "• Mismatched thread pitch",
+      "• Structural loads without rating"
+    ],
+    "image": "images/23A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_09.pdf"
+  },
+  {
+    "bin": "23B",
+    "name": "#8-32 × 3/4\" stainless Phillips pan-head machine screws",
+    "spec": [
+      "Size: #8-32 × 3/4\"",
+      "Material: Stainless steel",
+      "Head: Phillips pan head"
+    ],
+    "best": [
+      "• Matching tapped holes or nuts",
+      "• Fixture and appliance repairs",
+      "• Metal hardware assembly"
+    ],
+    "avoid": [
+      "• Driving directly into wood",
+      "• Mismatched thread pitch",
+      "• Structural loads without rating"
+    ],
+    "image": "images/23B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_10.pdf"
+  },
+  {
+    "bin": "24A",
+    "name": "#10-24 × 1/2\" stainless Phillips pan-head machine screws",
+    "spec": [
+      "Size: #10-24 × 1/2\"",
+      "Material: Stainless steel",
+      "Head: Phillips pan head"
+    ],
+    "best": [
+      "• Matching tapped holes or nuts",
+      "• Fixture and appliance repairs",
+      "• Metal hardware assembly"
+    ],
+    "avoid": [
+      "• Driving directly into wood",
+      "• Mismatched thread pitch",
+      "• Structural loads without rating"
+    ],
+    "image": "images/24A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_10.pdf"
+  },
+  {
+    "bin": "24B",
+    "name": "#10-24 × 3/4\" stainless Phillips pan-head machine screws",
+    "spec": [
+      "Size: #10-24 × 3/4\"",
+      "Material: Stainless steel",
+      "Head: Phillips pan head"
+    ],
+    "best": [
+      "• Matching tapped holes or nuts",
+      "• Fixture and appliance repairs",
+      "• Metal hardware assembly"
+    ],
+    "avoid": [
+      "• Driving directly into wood",
+      "• Mismatched thread pitch",
+      "• Structural loads without rating"
+    ],
+    "image": "images/24B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_10.pdf"
+  },
+  {
+    "bin": "25A",
+    "name": "1/4\" zinc-plated SAE flat washers",
+    "spec": [
+      "Size: 1/4\" nominal bolt size",
+      "Material: Zinc-plated steel",
+      "Head: Flat ring · No drive"
+    ],
+    "best": [
+      "• Spread bolt or nut pressure",
+      "• Protect finished surfaces",
+      "• Bridge normal clearance holes"
+    ],
+    "avoid": [
+      "• Replacing a locking device",
+      "• Oversized or damaged holes",
+      "• Corrosive exposure unless rated"
+    ],
+    "image": "images/25A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_10.pdf"
+  },
+  {
+    "bin": "25B",
+    "name": "5/16\" zinc-plated SAE flat washers",
+    "spec": [
+      "Size: 5/16\" nominal bolt size",
+      "Material: Zinc-plated steel",
+      "Head: Flat ring · No drive"
+    ],
+    "best": [
+      "• Spread bolt or nut pressure",
+      "• Protect finished surfaces",
+      "• Bridge normal clearance holes"
+    ],
+    "avoid": [
+      "• Replacing a locking device",
+      "• Oversized or damaged holes",
+      "• Corrosive exposure unless rated"
+    ],
+    "image": "images/25B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_10.pdf"
+  },
+  {
+    "bin": "26A",
+    "name": "1/4\"-20 × 1/2\" zinc-plated hex bolts",
+    "spec": [
+      "Size / type: 1/4\"-20 × 1/2\" zinc-plated hex bolts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Through-bolting brackets",
+      "• Joining metal or wood with nuts",
+      "• Removable assemblies"
+    ],
+    "avoid": [
+      "• Direct driving into wood",
+      "• Mismatched threads",
+      "• Unrated structural loads"
+    ],
+    "image": "images/26A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_11.pdf"
+  },
+  {
+    "bin": "26B",
+    "name": "1/4\"-20 × 1\" zinc-plated hex bolts",
+    "spec": [
+      "Size / type: 1/4\"-20 × 1\" zinc-plated hex bolts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Through-bolting brackets",
+      "• Joining metal or wood with nuts",
+      "• Removable assemblies"
+    ],
+    "avoid": [
+      "• Direct driving into wood",
+      "• Mismatched threads",
+      "• Unrated structural loads"
+    ],
+    "image": "images/26B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_11.pdf"
+  },
+  {
+    "bin": "27A",
+    "name": "1/4\"-20 × 1-1/2\" zinc-plated hex bolts",
+    "spec": [
+      "Size / type: 1/4\"-20 × 1-1/2\" zinc-plated hex bolts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Through-bolting brackets",
+      "• Joining metal or wood with nuts",
+      "• Removable assemblies"
+    ],
+    "avoid": [
+      "• Direct driving into wood",
+      "• Mismatched threads",
+      "• Unrated structural loads"
+    ],
+    "image": "images/27A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_11.pdf"
+  },
+  {
+    "bin": "27B",
+    "name": "5/16\"-18 × 1-1/2\" zinc-plated hex bolts",
+    "spec": [
+      "Size / type: 5/16\"-18 × 1-1/2\" zinc-plated hex bolts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Through-bolting brackets",
+      "• Joining metal or wood with nuts",
+      "• Removable assemblies"
+    ],
+    "avoid": [
+      "• Direct driving into wood",
+      "• Mismatched threads",
+      "• Unrated structural loads"
+    ],
+    "image": "images/27B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_11.pdf"
+  },
+  {
+    "bin": "28A",
+    "name": "1/4\" zinc-plated split lock washers",
+    "spec": [
+      "Size / type: 1/4\" zinc-plated split lock washers",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Under compatible nuts or heads",
+      "• Specified bolted assemblies",
+      "• Light-duty repairs"
+    ],
+    "avoid": [
+      "• Reliable vibration locking alone",
+      "• Soft surfaces without protection",
+      "• Replacing a flat washer"
+    ],
+    "image": "images/28A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_11.pdf"
+  },
+  {
+    "bin": "28B",
+    "name": "5/16\" zinc-plated split lock washers",
+    "spec": [
+      "Size / type: 5/16\" zinc-plated split lock washers",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Under compatible nuts or heads",
+      "• Specified bolted assemblies",
+      "• Light-duty repairs"
+    ],
+    "avoid": [
+      "• Reliable vibration locking alone",
+      "• Soft surfaces without protection",
+      "• Replacing a flat washer"
+    ],
+    "image": "images/28B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_12.pdf"
+  },
+  {
+    "bin": "29A",
+    "name": "1/4\" zinc-plated square-neck carriage bolts",
+    "spec": [
+      "Size / type: 1/4\" zinc-plated square-neck carriage bolts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Wood-to-wood through joints",
+      "• Smooth exposed bolt heads",
+      "• Furniture assembly"
+    ],
+    "avoid": [
+      "• Direct driving into wood",
+      "• Round metal holes without restraint",
+      "• Unrated structural loads"
+    ],
+    "image": "images/29A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_12.pdf"
+  },
+  {
+    "bin": "29B",
+    "name": "5/16\" zinc-plated square-neck carriage bolts",
+    "spec": [
+      "Size / type: 5/16\" zinc-plated square-neck carriage bolts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Wood-to-wood through joints",
+      "• Smooth exposed bolt heads",
+      "• Furniture assembly"
+    ],
+    "avoid": [
+      "• Direct driving into wood",
+      "• Round metal holes without restraint",
+      "• Unrated structural loads"
+    ],
+    "image": "images/29B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_12.pdf"
+  },
+  {
+    "bin": "30A",
+    "name": "1/4\" zinc-plated hex nuts",
+    "spec": [
+      "Size / type: 1/4\" zinc-plated hex nuts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Matching machine bolts",
+      "• Removable connections",
+      "• Securing washers and brackets"
+    ],
+    "avoid": [
+      "• Mismatched thread pitch",
+      "• Direct fastening into wood",
+      "• Unrated critical connections"
+    ],
+    "image": "images/30A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_12.pdf"
+  },
+  {
+    "bin": "30B",
+    "name": "5/16\" zinc-plated hex nuts",
+    "spec": [
+      "Size / type: 5/16\" zinc-plated hex nuts",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Matching machine bolts",
+      "• Removable connections",
+      "• Securing washers and brackets"
+    ],
+    "avoid": [
+      "• Mismatched thread pitch",
+      "• Direct fastening into wood",
+      "• Unrated critical connections"
+    ],
+    "image": "images/30B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_12.pdf"
+  },
+  {
+    "bin": "31A",
+    "name": "Furniture connector bolts",
+    "spec": [
+      "Size / type: Furniture connector bolts",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Flat-pack furniture",
+      "• Matching barrel nuts",
+      "• Removable furniture joints"
+    ],
+    "avoid": [
+      "• Direct driving into wood",
+      "• Mismatched connector threads",
+      "• Structural framing"
+    ],
+    "image": "images/31A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_13.pdf"
+  },
+  {
+    "bin": "31B",
+    "name": "Cross dowel barrel nuts",
+    "spec": [
+      "Size / type: Cross dowel barrel nuts",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Bed and table joints",
+      "• Matching connector bolts",
+      "• Concealed furniture joints"
+    ],
+    "avoid": [
+      "• Misaligned drilled holes",
+      "• Direct driving into wood",
+      "• Mismatched bolt threads"
+    ],
+    "image": "images/31B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_13.pdf"
+  },
+  {
+    "bin": "32A",
+    "name": "1/4\"-20 wood threaded inserts",
+    "spec": [
+      "Size / type: 1/4\"-20 wood threaded inserts",
+      "Material: Brass or steel (typical)"
+    ],
+    "best": [
+      "• Reusable furniture fasteners",
+      "• Removable legs and knobs",
+      "• Machine bolts in wood"
+    ],
+    "avoid": [
+      "• Thin or split wood",
+      "• Incorrect pilot hole",
+      "• Mismatched machine threads"
+    ],
+    "image": "images/32A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_13.pdf"
+  },
+  {
+    "bin": "32B",
+    "name": "1/4\"-20 threaded rod and coupling nuts",
+    "spec": [
+      "Size / type: 1/4\"-20 threaded rod and coupling nuts",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Joining matching threaded rods",
+      "• Custom-length fasteners",
+      "• Adjustable assemblies"
+    ],
+    "avoid": [
+      "• Mismatched pitch",
+      "• Unrated overhead suspension",
+      "• Insufficient thread engagement"
+    ],
+    "image": "images/32B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_13.pdf"
+  },
+  {
+    "bin": "33A",
+    "name": "Zinc-plated L-shaped corner brackets",
+    "spec": [
+      "Size / type: Zinc-plated L-shaped corner brackets",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Reinforcing small wood corners",
+      "• Cabinet repairs",
+      "• Light-duty box assembly"
+    ],
+    "avoid": [
+      "• Unrated structural support",
+      "• Incorrect screw length",
+      "• Unsupported heavy shelving"
+    ],
+    "image": "images/33A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_13.pdf"
+  },
+  {
+    "bin": "33B",
+    "name": "Zinc-plated flat mending plates",
+    "spec": [
+      "Size / type: Zinc-plated flat mending plates",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Joining flat wood surfaces",
+      "• Reinforcing small repairs",
+      "• Bridging light-duty seams"
+    ],
+    "avoid": [
+      "• Major structural repairs",
+      "• Unsupported heavy loads",
+      "• Replacing engineered connectors"
+    ],
+    "image": "images/33B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_14.pdf"
+  },
+  {
+    "bin": "34A",
+    "name": "Zinc-plated angle brackets",
+    "spec": [
+      "Size / type: Zinc-plated angle brackets",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Light-duty mounting",
+      "• Supporting small assemblies",
+      "• Reinforcing perpendicular joints"
+    ],
+    "avoid": [
+      "• Unrated heavy shelving",
+      "• Structural framing",
+      "• Weak mounting surfaces"
+    ],
+    "image": "images/34A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_14.pdf"
+  },
+  {
+    "bin": "34B",
+    "name": "Fender washers",
+    "spec": [
+      "Size / type: Fender washers",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Spreading pressure on soft wood",
+      "• Covering larger clearance holes",
+      "• Protecting thin sheet material"
+    ],
+    "avoid": [
+      "• Replacing a locking device",
+      "• Severely damaged holes",
+      "• Unrated structural repair"
+    ],
+    "image": "images/34B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_14.pdf"
+  },
+  {
+    "bin": "35A",
+    "name": "1/4\" hex-head lag screws",
+    "spec": [
+      "Size / type: 1/4\" hex-head lag screws",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Fastening brackets to solid wood",
+      "• Heavy-duty wood connections when",
+      "rated",
+      "• Mounting into studs"
+    ],
+    "avoid": [
+      "• Drywall alone",
+      "• Machine nuts",
+      "• Driving without suitable pilot hole"
+    ],
+    "image": "images/35A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_14.pdf"
+  },
+  {
+    "bin": "35B",
+    "name": "5/16\" hex-head lag screws",
+    "spec": [
+      "Size / type: 5/16\" hex-head lag screws",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Fastening brackets to solid wood",
+      "• Heavy-duty wood connections when",
+      "rated",
+      "• Mounting into studs"
+    ],
+    "avoid": [
+      "• Drywall alone",
+      "• Machine nuts",
+      "• Driving without suitable pilot hole"
+    ],
+    "image": "images/35B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_14.pdf"
+  },
+  {
+    "bin": "36A",
+    "name": "#9 × 3\" flat-head door hinge screws",
+    "spec": [
+      "Size / type: #9 × 3\" flat-head door hinge screws",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Securing compatible door hinges",
+      "• Reaching framing behind jambs",
+      "• Replacing suitable hinge screws"
+    ],
+    "avoid": [
+      "• Wrong head profile",
+      "• Unknown wiring or pipes",
+      "• Overtightening and stripping wood"
+    ],
+    "image": "images/36A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_15.pdf"
+  },
+  {
+    "bin": "36B",
+    "name": "Assorted short pan-head and flat-head door/cabinet hardware screws",
+    "spec": [
+      "Size / type: Assorted short pan-head and flat-head door/cabinet hardware",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Replacing cabinet hardware",
+      "• Small hinges and catches",
+      "• Matching original fasteners"
+    ],
+    "avoid": [
+      "• Wrong thread or length",
+      "• Piercing finished faces",
+      "• Structural connections"
+    ],
+    "image": "images/36B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_15.pdf"
+  },
+  {
+    "bin": "37A",
+    "name": "Zinc-plated utility hooks",
+    "spec": [
+      "Size / type: Zinc-plated utility hooks",
+      "Material: Zinc-plated steel"
+    ],
+    "best": [
+      "• Organizing light tools",
+      "• Hanging household items",
+      "• Mounting to suitable backing"
+    ],
+    "avoid": [
+      "• Unrated overhead loads",
+      "• Lifting people or equipment",
+      "• Weak drywall mounting"
+    ],
+    "image": "images/37A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_15.pdf"
+  },
+  {
+    "bin": "37B",
+    "name": "Eye bolts and larger screw eyes",
+    "spec": [
+      "Size / type: Eye bolts and larger screw eyes",
+      "Material: Steel (typical)"
+    ],
+    "best": [
+      "• Light-duty attachment points",
+      "• Matching nuts for eye bolts",
+      "• Wood mounting for screw eyes"
+    ],
+    "avoid": [
+      "• Unrated lifting",
+      "• Side loading unless rated",
+      "• Weak mounting surfaces"
+    ],
+    "image": "images/37B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_15.pdf"
+  },
+  {
+    "bin": "38A",
+    "name": "Specialty hollow-wall anchors",
+    "spec": [
+      "Size / type: Specialty hollow-wall anchors",
+      "Material: Plastic or metal (varies)"
+    ],
+    "best": [
+      "• Mounting in compatible hollow walls",
+      "• Fixtures within rated capacity",
+      "• Matching wall thickness"
+    ],
+    "avoid": [
+      "• Unrated ceiling loads",
+      "• Solid masonry unless approved",
+      "• Exceeding package rating"
+    ],
+    "image": "images/38A.png",
+    "pdf": "pdfs/Hardware_Reference_Page_15.pdf"
+  },
+  {
+    "bin": "38B",
+    "name": "Assorted anchor screws, washers, and matching fasteners",
+    "spec": [
+      "Size / type: Assorted anchor screws, washers, and matching fasteners",
+      "Material: Steel and plastic (varies)"
+    ],
+    "best": [
+      "• Replacing compatible anchor screws",
+      "• Matching thread and length",
+      "• Completing anchor assemblies"
+    ],
+    "avoid": [
+      "• Mixing incompatible anchor parts",
+      "• Oversized screws",
+      "• Unrated loads"
+    ],
+    "image": "images/38B.png",
+    "pdf": "pdfs/Hardware_Reference_Page_16.pdf"
+  },
+  {
+    "bin": "39",
+    "name": "Household repair odds and ends: PTFE plumber’s tape, rubber washers, small hose clamps, furniture felt pads, rubber bumpers, and assorted small replacement hardware",
+    "spec": [
+      "Size / type: Assorted sizes; match original part",
+      "Material: PTFE, rubber, steel, felt (varies)"
+    ],
+    "best": [
+      "• PTFE tape on suitable pipe threads",
+      "• Felt pads and rubber bumpers",
+      "• Matching clamps and washers"
+    ],
+    "avoid": [
+      "• PTFE on compression sealing faces",
+      "• Wrong clamp size or pressure rating",
+      "• Unrated critical repairs"
+    ],
+    "image": null,
+    "pdf": "pdfs/Hardware_Reference_Page_16.pdf"
+  }
+]
